@@ -1,0 +1,5 @@
+*.o
+*.exe
+hash.exe
+test.txt
+hash_output.txt
